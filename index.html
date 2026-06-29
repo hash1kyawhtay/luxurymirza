@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxury Mirza - Premium Luxury Watch Dealer in Yangon, Myanmar. Specializing in Rolex, Patek Philippe, Audemars Piguet, and Richard Mille. Visit our Pabedan showroom.">
+  <title>Luxury Mirza | Premium Watch Dealer | Yangon, Myanmar</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  
+  <!-- Sticky Glassmorphic Header -->
+  <header id="main-header" class="site-header">
+    <div class="header-container">
+      <a href="#" class="logo-link" id="header-logo-link">
+        <img src="assets/logo.jpg" alt="Luxury Mirza Logo" class="brand-logo" width="50" height="50">
+        <span class="brand-title">LUXURY MIRZA</span>
+      </a>
+      
+      <nav id="main-nav" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link-item">Home</a></li>
+          <li><a href="#collection" class="nav-link-item">Inventory</a></li>
+          <li><a href="#about" class="nav-link-item">About Us</a></li>
+          <li><a href="#contact" class="nav-link-item">Inquire</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-cta">
+        <a href="tel:+9595197342" class="btn btn-secondary contact-tel-btn" id="btn-call-header">
+          <i class="fa-solid fa-phone"></i> +95 9 519 7342
+        </a>
+        <button class="mobile-menu-toggle" id="btn-menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (Translucent Overlay) -->
+  <div id="mobile-nav-drawer" class="mobile-drawer" inert>
+    <button class="drawer-close-btn" id="btn-close-drawer" aria-label="Close Menu">&times;</button>
+    <nav class="drawer-nav">
+      <ul>
+        <li><a href="#hero" class="drawer-link">Home</a></li>
+        <li><a href="#collection" class="drawer-link">Inventory</a></li>
+        <li><a href="#about" class="drawer-link">About Us</a></li>
+        <li><a href="#contact" class="drawer-link">Inquire</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <p class="drawer-address"><i class="fa-solid fa-location-dot"></i> Kone Zay Tan, Pabedan, Yangon</p>
+      <a href="tel:+9595197342" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Call Now</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-content fade-in-up">
+        <h2 class="hero-subtitle">CURATED HOROLOGY</h2>
+        <h1 class="hero-title">The Art of <span class="accent-gold">Exquisite</span> Timekeeping</h1>
+        <p class="hero-description">Yangon's premier destination for authenticated luxury timepieces. Buy, sell, and trade the world's most coveted watchmakers.</p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn btn-primary" id="btn-hero-explore">Explore Collections</a>
+          <a href="#contact" class="btn btn-outline" id="btn-hero-appointment">Book Private Viewing</a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <a href="#collection" aria-label="Scroll to collections">
+          <span class="scroll-mouse"><span class="wheel"></span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Brands Banner / Scrolling Marquee -->
+    <section id="brands" class="brands-section" aria-label="Featured Brands">
+      <div class="brands-container">
+        <h2 class="section-sub-label">Authorized Authenticity</h2>
+        <div class="brands-marquee-wrapper">
+          <div class="brands-marquee">
+            <span class="brand-item">Rolex</span>
+            <span class="brand-item">Patek Philippe</span>
+            <span class="brand-item">Audemars Piguet</span>
+            <span class="brand-item">Richard Mille</span>
+            <span class="brand-item">Omega</span>
+            <span class="brand-item">Vacheron Constantin</span>
+            <span class="brand-item">Hublot</span>
+            <span class="brand-item">Cartier</span>
+          </div>
+          <!-- Duplicate for seamless scroll -->
+          <div class="brands-marquee" aria-hidden="true">
+            <span class="brand-item">Rolex</span>
+            <span class="brand-item">Patek Philippe</span>
+            <span class="brand-item">Audemars Piguet</span>
+            <span class="brand-item">Richard Mille</span>
+            <span class="brand-item">Omega</span>
+            <span class="brand-item">Vacheron Constantin</span>
+            <span class="brand-item">Hublot</span>
+            <span class="brand-item">Cartier</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watch Catalog / Inventory Section -->
+    <section id="collection" class="catalog-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">The Showroom Inventory</h2>
+          <div class="title-accent-bar"></div>
+          <p class="section-desc">Discover our hand-selected curation of verified, exceptional luxury watches.</p>
+        </div>
+
+        <!-- Catalog Controls (Semantic Search) -->
+        <div class="catalog-controls">
+          <search id="catalog-search-container">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass search-icon"></i>
+              <input type="search" id="catalog-search" placeholder="Search by model, reference, color..." aria-label="Search watch inventory">
+            </div>
+          </search>
+          
+          <div class="filter-group" role="group" aria-label="Filter watches by brand">
+            <button class="filter-btn active" data-filter="all" id="btn-filter-all">All</button>
+            <button class="filter-btn" data-filter="rolex" id="btn-filter-rolex">Rolex</button>
+            <button class="filter-btn" data-filter="patek" id="btn-filter-patek">Patek Philippe</button>
+            <button class="filter-btn" data-filter="ap" id="btn-filter-ap">Audemars Piguet</button>
+            <button class="filter-btn" data-filter="richard" id="btn-filter-richard">Richard Mille</button>
+          </div>
+        </div>
+
+        <!-- Watch Grid -->
+        <div class="watch-grid" id="watch-grid">
+          
+          <!-- Rolex Card -->
+          <article class="watch-card" data-brand="rolex" id="watch-rolex-daytona">
+            <figure class="watch-card-image-wrapper">
+              <img src="assets/rolex_daytona.png" alt="Rolex Cosmograph Daytona" class="watch-card-img" width="400" height="400" loading="lazy">
+              <div class="watch-badge badge-available">Available</div>
+            </figure>
+            <div class="watch-card-info">
+              <span class="watch-brand-name">Rolex</span>
+              <h3 class="watch-model-title">Cosmograph Daytona</h3>
+              <p class="watch-ref-num">Ref. 116503</p>
+              <div class="watch-card-bottom">
+                <span class="watch-price">$24,500 USD</span>
+                <button class="btn btn-outline-gold btn-sm view-details-btn" data-watch-id="rolex-daytona" id="btn-view-rolex-daytona">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Patek Philippe Card -->
+          <article class="watch-card" data-brand="patek" id="watch-patek-nautilus">
+            <figure class="watch-card-image-wrapper">
+              <img src="assets/patek_nautilus.png" alt="Patek Philippe Nautilus" class="watch-card-img" width="400" height="400" loading="lazy">
+              <div class="watch-badge badge-inquire">Price on Request</div>
+            </figure>
+            <div class="watch-card-info">
+              <span class="watch-brand-name">Patek Philippe</span>
+              <h3 class="watch-model-title">Nautilus Blue Dial</h3>
+              <p class="watch-ref-num">Ref. 5711/1A-010</p>
+              <div class="watch-card-bottom">
+                <span class="watch-price">$98,000 USD</span>
+                <button class="btn btn-outline-gold btn-sm view-details-btn" data-watch-id="patek-nautilus" id="btn-view-patek-nautilus">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Audemars Piguet Card -->
+          <article class="watch-card" data-brand="ap" id="watch-ap-royaloak">
+            <figure class="watch-card-image-wrapper">
+              <img src="assets/ap_royal_oak.png" alt="Audemars Piguet Royal Oak" class="watch-card-img" width="400" height="400" loading="lazy">
+              <div class="watch-badge badge-available">Available</div>
+            </figure>
+            <div class="watch-card-info">
+              <span class="watch-brand-name">Audemars Piguet</span>
+              <h3 class="watch-model-title">Royal Oak Rose Gold</h3>
+              <p class="watch-ref-num">Ref. 15500OR</p>
+              <div class="watch-card-bottom">
+                <span class="watch-price">$62,500 USD</span>
+                <button class="btn btn-outline-gold btn-sm view-details-btn" data-watch-id="ap-royaloak" id="btn-view-ap-royaloak">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Richard Mille Card -->
+          <article class="watch-card" data-brand="richard" id="watch-rm-1103">
+            <figure class="watch-card-image-wrapper">
+              <img src="assets/richard_mille.png" alt="Richard Mille RM 11-03 Carbon" class="watch-card-img" width="400" height="400" loading="lazy">
+              <div class="watch-badge badge-reserved">Private Collection</div>
+            </figure>
+            <div class="watch-card-info">
+              <span class="watch-brand-name">Richard Mille</span>
+              <h3 class="watch-model-title">RM 11-03 Flyback Chrono</h3>
+              <p class="watch-ref-num">Ref. RM11-03 Carbon</p>
+              <div class="watch-card-bottom">
+                <span class="watch-price">Call for Price</span>
+                <button class="btn btn-outline-gold btn-sm view-details-btn" data-watch-id="rm-1103" id="btn-view-rm-1103">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Native Dynamic Details Dialog -->
+    <dialog id="watch-detail-dialog" class="watch-dialog">
+      <div class="dialog-content">
+        <button class="dialog-close-btn" id="btn-close-dialog" aria-label="Close dialog">&times;</button>
+        
+        <div class="dialog-body">
+          <div class="dialog-gallery">
+            <img id="modal-watch-img" src="" alt="" class="modal-watch-image" width="500" height="500">
+          </div>
+          
+          <div class="dialog-info">
+            <span id="modal-watch-brand" class="modal-brand-label">Brand</span>
+            <h2 id="modal-watch-title" class="modal-watch-name">Model Title</h2>
+            <p id="modal-watch-ref" class="modal-ref-number">Ref. Reference</p>
+            
+            <div class="watch-specifications">
+              <h3>Specifications</h3>
+              <ul>
+                <li><strong>Case Size:</strong> <span id="modal-spec-case">--</span></li>
+                <li><strong>Material:</strong> <span id="modal-spec-material">--</span></li>
+                <li><strong>Dial:</strong> <span id="modal-spec-dial">--</span></li>
+                <li><strong>Movement:</strong> <span id="modal-spec-movement">--</span></li>
+                <li><strong>Condition:</strong> <span id="modal-spec-condition">--</span></li>
+              </ul>
+            </div>
+            
+            <div class="dialog-price-section">
+              <span class="price-label">Estimated Value</span>
+              <span id="modal-watch-price" class="modal-price-val">Price</span>
+            </div>
+            
+            <div class="dialog-cta-group">
+              <a href="" id="modal-telegram-btn" target="_blank" class="btn btn-primary btn-telegram">
+                <i class="fa-brands fa-telegram"></i> Telegram Inquiry
+              </a>
+              <a href="tel:+9595197342" class="btn btn-secondary">
+                <i class="fa-solid fa-phone"></i> Direct Call
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="container">
+        <div class="about-wrapper">
+          <div class="about-text-content">
+            <h2 class="section-sub-label">THE LUXURY MIRZA STATEMENT</h2>
+            <h3 class="about-headline">Yangon's Definitive Showroom for Fine Horology</h3>
+            <div class="accent-line"></div>
+            <p>At **Luxury Mirza**, we believe that a fine wristwatch is more than just a device to measure time. It is a masterpiece of micro-engineering, a personal statement of elegance, and a legacy asset.</p>
+            <p>Located in the heart of Pabedan Township at the **Great Cairo Condo**, our exclusive showroom provides a secure, private environment where watch collectors can buy, trade, and inspect some of the rarest timepieces in the world. Every single watch in our custody undergoes rigorous diagnostic screening, timing calibration, and multi-point authenticity verification.</p>
+            
+            <div class="hallmarks">
+              <div class="hallmark-item">
+                <i class="fa-solid fa-shield-halved gold-icon"></i>
+                <div>
+                  <h4>100% Certified Authenticity</h4>
+                  <p>Every timepiece is fully vetted, verified, and comes with a lifetime authenticity guarantee.</p>
+                </div>
+              </div>
+              <div class="hallmark-item">
+                <i class="fa-solid fa-gem gold-icon"></i>
+                <div>
+                  <h4>Private Showroom Experience</h4>
+                  <p>In-person, secure viewings by appointment in Pabedan Township, Yangon.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-visuals">
+            <div class="showroom-photo-frame">
+              <img src="assets/logo.jpg" alt="Luxury Mirza Showroom Logo Shield" class="showroom-branding-img">
+              <div class="showroom-caption">
+                <p><strong>Luxury Mirza Showroom</strong></p>
+                <p>Great Cairo Condo, Kone Zay Tan St, Yangon</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry / Booking Form Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Schedule a Consultation</h2>
+          <div class="title-accent-bar"></div>
+          <p class="section-desc">Request a private viewing, inquire about watch availability, or request a valuation.</p>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form id="inquiry-form" class="inquiry-form-container">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="client-name">Your Full Name</label>
+                <input type="text" id="client-name" name="name" required autocomplete="name" placeholder="e.g. U Kyaw Htay">
+              </div>
+              <div class="form-group">
+                <label for="client-phone">Phone Number</label>
+                <input type="tel" id="client-phone" name="phone" required autocomplete="tel" inputmode="tel" placeholder="e.g. +95 9 ...">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="inquiry-type">Inquiry Type</label>
+                <select id="inquiry-type" name="type">
+                  <option value="viewing">Private Showroom Appointment</option>
+                  <option value="buy">Purchase Inquiry</option>
+                  <option value="sell">Sell / Trade-in My Watch</option>
+                  <option value="sourcing">Watch Sourcing Request</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="selected-watch">Timepiece of Interest</label>
+                <select id="selected-watch" name="watch">
+                  <option value="none">General Inquiry</option>
+                  <option value="rolex-daytona">Rolex Cosmograph Daytona (Ref. 116503)</option>
+                  <option value="patek-nautilus">Patek Philippe Nautilus (Ref. 5711)</option>
+                  <option value="ap-royaloak">Audemars Piguet Royal Oak (Ref. 15500OR)</option>
+                  <option value="rm-1103">Richard Mille RM 11-03 Carbon</option>
+                  <option value="other">Other Brand / Model (Detail below)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiry-details">Additional Details</label>
+              <textarea id="inquiry-details" name="details" rows="5" placeholder="Specify watch dials, box/papers availability, or preferred appointment dates..."></textarea>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="btn btn-primary btn-submit-form" id="btn-submit-inquiry">
+                <i class="fa-solid fa-paper-plane"></i> Submit Secure Inquiry
+              </button>
+            </div>
+            
+            <div id="form-feedback" class="form-status-message" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="assets/logo.jpg" alt="Luxury Mirza Shield Logo" width="40" height="40">
+          <span>LUXURY MIRZA</span>
+        </div>
+        <p class="footer-brand-tagline">Curating the world's most elite horological masterpieces with verified authenticity.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/p/Luxury-Mirza-61566424713557/" target="_blank" aria-label="Facebook Profile" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.youtube.com/@luxurymirza1" target="_blank" aria-label="YouTube Channel" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@luxurymirza1" target="_blank" aria-label="TikTok Account" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://t.me/watchdealermm1" target="_blank" aria-label="Telegram Channel" class="social-link"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-nav">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#collection">Showroom Inventory</a></li>
+          <li><a href="#about">About Showroom</a></li>
+          <li><a href="#contact">Book Viewing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-showroom">
+        <h4>Showroom Address</h4>
+        <p class="footer-address">
+          <i class="fa-solid fa-location-dot gold-icon"></i> 
+          Great Cairo Condo, <br>
+          Kone Zay Tan St (Middle), <br>
+          Pabedan Township, <br>
+          Yangon, Myanmar
+        </p>
+        <p class="footer-hours">
+          <i class="fa-solid fa-clock gold-icon"></i> Showroom Hours: <br>
+          Mon - Sat: 10:00 AM - 6:00 PM <br>
+          Sun: By Appointment Only
+        </p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Direct Hotline</h4>
+        <p class="footer-phone"><a href="tel:+9595197342"><i class="fa-solid fa-phone gold-icon"></i> +95 9 519 7342</a></p>
+        <p class="footer-email"><i class="fa-solid fa-envelope gold-icon"></i> inquiry@luxurymirza.com</p>
+        <a href="https://t.me/watchdealermm1" target="_blank" class="btn btn-outline-gold btn-sm btn-footer-telegram">
+          <i class="fa-brands fa-telegram"></i> Telegram Concierge
+        </a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom text-center">
+      <div class="container">
+        <p>&copy; 2026 Luxury Mirza. All Rights Reserved. Vetted Authenticity Guaranteed.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Javascript -->
+  <script src="index.js"></script>
+</body>
+</html>
